@@ -64,6 +64,8 @@ description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習�
 - 2026-11-29 第 19 回（詐騙論壇）：47 選 BF 正確；
   - 48 寫 panic，應為 **urgent**：原文是 a sense of urgency，空格在 a(n) ＿ situation，要填形容詞。
   - 49 寫 contact，應為 **confirmation**：原文是 The store confirmed，seek 後面接名詞，意思是求證。
+    - 為什麼 contact 不行：seek ＿ from a source 的意思是「從來源取得某物」（advice、help、information、confirmation）；要表達「聯絡」得說 seek contact with。下一句 check the facts 也說明重點是查證，而且 The store confirmed → confirmation 符合字形變化。
+    - 技巧：**兩個字都說得通時，看空格後的介系詞和前後句的重點。**
   - 50 寫 got scammed，應為 **fall for**：題目定義是 deceived by，後面要接受詞。
 - 11-16 也錯過一次：believe 不能接 as，應為 interpreted。
 - 弱點：填字前沒有先判斷詞性、沒有回原文找換句話說的同義字、沒有做字形變化。
