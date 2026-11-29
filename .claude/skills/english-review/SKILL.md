@@ -3,7 +3,7 @@ name: english-review
 description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習建議。批改英文中譯英、作文、篇章結構、閱讀或詞彙題，或規劃英文複習時使用。
 ---
 
-# 學測英文注意事項（更新至 2026-11-22）
+# 學測英文注意事項（更新至 2026-11-29）
 
 ## 成績紀錄
 | 日期 | 內容 | 結果 |
@@ -15,6 +15,7 @@ description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習�
 | 2026-11-16 | 妙妙第十一回作文（中樂透十萬元，圖表題） | 預估 12/20 |
 | 2026-11-19 | 醫療主題中譯英 14 句（課本 p.126-127） | 預估 33/56 |
 | 2026-11-22 | 中譯英（AI 資料中心耗電） | 預估 7/8 |
+| 2026-11-29 | 中譯英（棒球迷迷信，LiveABC 116 學測模擬） | 預估 7/8（第 1 題 3/4、第 2 題 4/4） |
 
 **強項**：閱讀測驗（24/24 全對）。
 **最弱題型**：篇章結構（4/8），以及文章結構題（寫作手法題、指涉題）。
@@ -23,7 +24,7 @@ description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習�
 
 ### 文法
 - **可數名詞單複數與冠詞**（最常反覆）：data center 應為 data centers、money problem 應為 money problems、漏掉 a／the。
-- **主詞動詞單複數不一致**。
+- **主詞動詞單複數不一致**（仍反覆出現）：11-29 寫成 actions ... ranges，應為 actions ... range，或改主詞為 behavior ranges。
 - **時態**：描述過去的事卻用現在式。
 - **逗號接句**（comma splice）：中譯英和作文都出現。
 - **子句缺限定動詞**：when 子句寫成 when ... being damaged。
@@ -50,7 +51,7 @@ description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習�
 - 翻完要逐詞對照中文，確認每個修飾語都有譯到。
 
 ### 拼字
-- 拼錯基本單字：dameged、caugh、healt、immume、relience、feel／fell、Futhermore。
+- 拼錯基本單字：dameged、caugh、healt、immume、relience、feel／fell、Futhermore、supress（應為 suppress）。
 - 連字號：solar-powered。
 
 ### 作文
@@ -62,7 +63,12 @@ description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習�
 - 寫作手法題、文章結構題。
 
 ## 已掌握的句型（可以鼓勵多用）
-inspire sb to V、one of which、strike a balance、pose a threat to、not A but B。
+inspire sb to V、one of which、strike a balance、pose a threat to、not A but B、range from A to B（搭配 V-ing 的平行結構）、for fear that、what they say。
+
+### 11-29 參考答案（棒球迷迷信）
+1. The superstitious behavior of baseball fans ranges from wearing colors that represent good luck to eating foods that can suppress their opponents.
+2. They are also careful about what they say, for fear that careless remarks might change the outcome of the game.
+- 用字：「不經意的話」用 careless remarks 更貼切。
 
 ## 練習建議
 1. **中譯英**：每週至少 2 篇。寫完後用下面的自我檢查表檢查一次再交。
