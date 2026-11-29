@@ -43,6 +43,7 @@ description: Kuoyi 學測數學已知的錯誤觀念與練習建議。檢討數�
   |---|---|---|---|---|
   | 180° − θ（補角） | sin θ | −cos θ | −tan θ | 補角 sin 相等，cos 相反 |
   | 90° − θ（餘角） | cos θ | sin θ | 1/tan θ | sin 和 cos 互換 |
+  | 90° + θ | cos θ | −sin θ | −1/tan θ | sin 和 cos 互換，落在第二象限，cos、tan 加負號 |
   | −θ（負角） | −sin θ | cos θ | −tan θ | 只有 cos 不變號 |
   | 180° + θ | −sin θ | −cos θ | tan θ | 只有 tan 不變號 |
   - 用途：中點兩側的角互補（cos 差負號）；三角形中 sin A = sin(B + C)、cos A = −cos(B + C)。
