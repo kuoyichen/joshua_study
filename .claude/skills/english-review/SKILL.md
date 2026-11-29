@@ -27,6 +27,7 @@ description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習�
 - **主詞動詞單複數不一致**（仍反覆出現）：11-29 寫成 actions ... ranges，應為 actions ... range，或改主詞為 behavior ranges。
 - **時態**：描述過去的事卻用現在式。
 - **逗號接句**（comma splice）：中譯英和作文都出現。
+  - 觀念釐清（11-29）：學生以為「, fearing that」也是逗號接句，其實不是。逗號後面**不能接完整句子**（主詞 + 動詞，例如 , they fear that），但**可以接 V-ing 分詞構句**（, fearing that）或 for fear that；不能接原形動詞（, fear that）。
 - **子句缺限定動詞**：when 子句寫成 when ... being damaged。
 - **Only + 副詞片語放句首沒有倒裝**。
 - **介系詞後的詞性**：介系詞後面接原形動詞或形容詞（應接名詞或動名詞）。
