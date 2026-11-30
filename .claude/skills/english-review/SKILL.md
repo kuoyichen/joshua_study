@@ -3,7 +3,7 @@ name: english-review
 description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習建議。批改英文中譯英、作文、篇章結構、閱讀或詞彙題，或規劃英文複習時使用。
 ---
 
-# 學測英文注意事項（更新至 2026-11-29）
+# 學測英文注意事項（更新至 2026-11-30）
 
 ## 成績紀錄
 | 日期 | 內容 | 結果 |
@@ -17,6 +17,7 @@ description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習�
 | 2026-11-22 | 中譯英（AI 資料中心耗電） | 預估 7/8 |
 | 2026-11-29 | 中譯英（棒球迷迷信，LiveABC 116 學測模擬） | 預估 7/8（第 1 題 3/4、第 2 題 4/4） |
 | 2026-11-29 | LiveABC 116 必勝模擬第 19 回混合題（詐騙論壇） | 47 對；48、49、50 填字題錯 |
+| 2026-11-30 | 中譯英（人類用火，嚴格批改） | 4/8 |
 
 **強項**：閱讀測驗（24/24 全對）。
 **最弱題型**：篇章結構（4/8），以及文章結構題（寫作手法題、指涉題）。
@@ -42,6 +43,10 @@ description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習�
 - 同位語 **the question of whether**（寫成 the question that whether）。
 - **it is best not to V**、**prevent sth from V-ing**。
 
+- **不可數名詞與單複數**（11-30）：evidence 不可數，不能寫 evidences；「人類的歷史」是 the history of humans，不是 the history of human。
+- **ability 後面接 to V**（11-30）：The ability to make and control fire，不是 The ability that human can produce。
+- **主詞前後一致**（11-30）：主詞是「人類」就一路用 humans／themselves，不要中途改成 us。
+
 ### 用字與搭配
 - 中式英文、用字精準度不足：debate／communication、clone／replicate、scenario 誤用（應為 condition）、believe 不能接 as（應用 interpreted as）。
 - 動詞與介系詞搭配：consent to、approve of、answers to、bring peace to。
@@ -49,7 +54,7 @@ description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習�
 - 詞彙題：suspended 與 renewed 混淆。
 
 ### 漏譯
-- 漏譯修飾語：「很多」、「內心」（inner peace）、「炙熱」、「高燒」、「旨在」、AI。
+- 漏譯修飾語：「很多」、「內心」（inner peace）、「炙熱」、「高燒」、「旨在」、AI、「大約」（about）。
 - 翻完要逐詞對照中文，確認每個修飾語都有譯到。
 
 ### 拼字
@@ -77,6 +82,11 @@ description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習�
 
 ## 已掌握的句型（可以鼓勵多用）
 inspire sb to V、one of which、strike a balance、pose a threat to、not A but B、range from A to B（搭配 V-ing 的平行結構）、for fear that、what they say。
+
+### 11-30 參考答案（人類用火）
+1. New evidence shows that the history of humans making fire can be traced back to about 400,000 years ago.
+2. The ability to make and control fire enabled humans to obtain warmth and protect themselves from threats.
+- 用字：keep us from threat 應改為 protect themselves from threats（threat 用複數）。
 
 ### 11-29 參考答案（棒球迷迷信）
 1. The superstitious behavior of baseball fans ranges from wearing colors that represent good luck to eating foods that can suppress their opponents.
