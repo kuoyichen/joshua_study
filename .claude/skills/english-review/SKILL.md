@@ -3,7 +3,7 @@ name: english-review
 description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習建議。批改英文中譯英、作文、篇章結構、閱讀或詞彙題，或規劃英文複習時使用。
 ---
 
-# 學測英文注意事項（更新至 2026-11-30）
+# 學測英文注意事項（更新至 2026-12-02）
 
 ## 成績紀錄
 | 日期 | 內容 | 結果 |
@@ -18,6 +18,7 @@ description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習�
 | 2026-11-29 | 中譯英（棒球迷迷信，LiveABC 116 學測模擬） | 預估 7/8（第 1 題 3/4、第 2 題 4/4） |
 | 2026-11-29 | LiveABC 116 必勝模擬第 19 回混合題（詐騙論壇） | 47 對；48、49、50 填字題錯 |
 | 2026-11-30 | 中譯英（人類用火，嚴格批改） | 4/8 |
+| 2026-12-02 | 課本 p.138-139 政治法律主題中譯英 14 句 | 預估 28/56 |
 
 **強項**：閱讀測驗（24/24 全對）。
 **最弱題型**：篇章結構（4/8），以及文章結構題（寫作手法題、指涉題）。
@@ -26,9 +27,10 @@ description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習�
 
 ### 文法
 - **可數名詞單複數與冠詞**（最常反覆）：data center 應為 data centers、money problem 應為 money problems、漏掉 a／the。
-- **主詞動詞單複數不一致**（仍反覆出現）：11-29 寫成 actions ... ranges，應為 actions ... range，或改主詞為 behavior ranges。
+- **主詞動詞單複數不一致**（仍反覆出現）：11-29 寫成 actions ... ranges，應為 actions ... range，或改主詞為 behavior ranges。12-02 又出現：services is、police works（police 是複數，應為 police work）；代名詞 it／they 混用，指同一個複數名詞要一路用 they。
 - **時態**：描述過去的事卻用現在式。
 - **逗號接句**（comma splice）：中譯英和作文都出現。
+  - 12-02：「, however,」連接兩個完整句子也是逗號接句，要改成「; however,」或句號分開。
   - 觀念釐清（11-29）：學生以為「, fearing that」也是逗號接句，其實不是。逗號後面**不能接完整句子**（主詞 + 動詞，例如 , they fear that），但**可以接 V-ing 分詞構句**（, fearing that）或 for fear that；不能接原形動詞（, fear that）。
 - **子句缺限定動詞**：when 子句寫成 when ... being damaged。
 - **Only + 副詞片語放句首沒有倒裝**。
@@ -43,22 +45,26 @@ description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習�
 - 同位語 **the question of whether**（寫成 the question that whether）。
 - **it is best not to V**、**prevent sth from V-ing**。
 
-- **不可數名詞與單複數**（11-30）：evidence 不可數，不能寫 evidences；「人類的歷史」是 the history of humans，不是 the history of human。
+- **不可數名詞與單複數**（11-30、12-02 兩次）：evidence 不可數，不能寫 evidences（已經錯第二次）；「人類的歷史」是 the history of humans，不是 the history of human。
 - **ability 後面接 to V**（11-30）：The ability to make and control fire，不是 The ability that human can produce。
 - **主詞前後一致**（11-30）：主詞是「人類」就一路用 humans／themselves，不要中途改成 us。
 
+- **As 子句缺動詞**（12-02）：As 引導的子句也要有主詞和限定動詞。
+- **平行結構**（12-02）：and 前後要同詞性，不能前面是限定動詞、後面接 and causing。
+
 ### 用字與搭配
+- 法律用字（12-02）：constitution（憲法）／amendment（修正案）、the accused／defendant（被告）、court（法院）、legal system（法律制度）、examine evidence（審查證據）、labor law（勞動法）、family law（家事法）。
 - 中式英文、用字精準度不足：debate／communication、clone／replicate、scenario 誤用（應為 condition）、believe 不能接 as（應用 interpreted as）。
 - 動詞與介系詞搭配：consent to、approve of、answers to、bring peace to。
 - 醫療用字：prescribed、follow the doctor's advice、disadvantaged groups、medical care；「喉嚨」是 throat 不是 mouth。
 - 詞彙題：suspended 與 renewed 混淆。
 
 ### 漏譯
-- 漏譯修飾語：「很多」、「內心」（inner peace）、「炙熱」、「高燒」、「旨在」、AI、「大約」（about）。
+- 漏譯修飾語：「很多」、「內心」（inner peace）、「炙熱」、「高燒」、「旨在」、AI、「大約」（about）、「所有」、「其他」、「至少」（12-02）。
 - 翻完要逐詞對照中文，確認每個修飾語都有譯到。
 
 ### 拼字
-- 拼錯基本單字：dameged、caugh、healt、immume、relience、feel／fell、Futhermore、supress（應為 suppress）。
+- 拼錯基本單字：dameged、caugh、healt、immume、relience、feel／fell、Futhermore、supress（應為 suppress）；12-02：well（應為 will）、benificial（beneficial）、amost（almost）、presedential（presidential）、county（country）、Utimately（Ultimately）、safty（safety）、recieve（receive）、heave、get rid off（get rid of）、beside（besides，「此外」）。
 - 連字號：solar-powered。
 
 ### 作文
@@ -81,7 +87,7 @@ description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習�
 - 寫作手法題、文章結構題。
 
 ## 已掌握的句型（可以鼓勵多用）
-inspire sb to V、one of which、strike a balance、pose a threat to、not A but B、range from A to B（搭配 V-ing 的平行結構）、for fear that、what they say。
+inspire sb to V、one of which、strike a balance、pose a threat to、not A but B、range from A to B（搭配 V-ing 的平行結構）、for fear that、what they say、give top priority to、piece together、at large、long-awaited（12-02 用得好）。
 
 ### 11-30 參考答案（人類用火）
 1. New evidence shows that the history of humans making fire can be traced back to about 400,000 years ago.
