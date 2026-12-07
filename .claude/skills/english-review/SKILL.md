@@ -3,7 +3,7 @@ name: english-review
 description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習建議。批改英文中譯英、作文、篇章結構、閱讀或詞彙題，或規劃英文複習時使用。
 ---
 
-# 學測英文注意事項（更新至 2026-12-02）
+# 學測英文注意事項（更新至 2026-12-07）
 
 ## 成績紀錄
 | 日期 | 內容 | 結果 |
@@ -19,6 +19,7 @@ description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習�
 | 2026-11-29 | LiveABC 116 必勝模擬第 19 回混合題（詐騙論壇） | 47 對；48、49、50 填字題錯 |
 | 2026-11-30 | 中譯英（人類用火，嚴格批改） | 4/8 |
 | 2026-12-02 | 課本 p.138-139 政治法律主題中譯英 14 句 | 預估 28/56 |
+| 2026-12-07 | 妙妙第 14 回作文（求職信） | 預估 13/20 |
 
 **強項**：閱讀測驗（24/24 全對）。
 **最弱題型**：篇章結構（4/8），以及文章結構題（寫作手法題、指涉題）。
@@ -36,7 +37,7 @@ description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習�
 - **Only + 副詞片語放句首沒有倒裝**。
 - **介系詞後的詞性**：介系詞後面接原形動詞或形容詞（應接名詞或動名詞）。
 - **祈使句當主詞**：應改用動名詞當主詞。
-- **連接詞**：Because 和 so 並用；or 後面缺完整子句；but 後面多加 to。
+- **連接詞**：Because 和 so 並用（11-19、12-07 兩次）；or 後面缺完整子句；but 後面多加 to。
 - **The reason ... is because**（應為 The reason ... is that）。
 - **平行結構錯誤**。
 - **假設語氣**：與現在事實相反要用 were／would。
@@ -64,10 +65,13 @@ description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習�
 - 翻完要逐詞對照中文，確認每個修飾語都有譯到。
 
 ### 拼字
-- 拼錯基本單字：dameged、caugh、healt、immume、relience、feel／fell、Futhermore、supress（應為 suppress）；12-02：well（應為 will）、benificial（beneficial）、amost（almost）、presedential（presidential）、county（country）、Utimately（Ultimately）、safty（safety）、recieve（receive）、heave、get rid off（get rid of）、beside（besides，「此外」）。
+- 拼錯基本單字：dameged、caugh、healt、immume、relience、feel／fell、Futhermore、supress（應為 suppress）；12-02：well（應為 will）、benificial（beneficial）、amost（almost）、presedential（presidential）、county（country）、Utimately（Ultimately）、safty（safety）、recieve（receive）、heave、get rid off（get rid of）、beside（besides，「此外」）；12-07：welling、acadamics（academics）、interect（interest）、oppertunity（opportunity）、every end。
 - 連字號：solar-powered。
 
 ### 作文
+- **書信格式**（12-07 求職信）：開頭不用 Hello，要寫 Dear Sir or Madam,；結尾寫 Best regards, 再換行署名。
+- **12-07 求職信的錯誤**：an university（應為 a university，看開頭音）；used to paid（used to + 原形）；I've taken… when I'm in high school（過去的事應為 I took… when I was）；a work（工作是 a job，work 不可數）；間接問句 why I'm suitable 不要加問號、直接問句要倒裝；English 要大寫；題目要求「提問」時要寫成完整問句，不能只列主題，也不要用逗號接句。
+- 12-07 優點：題目要求都有回應；用 TOEIC 925 當具體證據。
 - 審題：漏寫題目要求的內容（例如「分享自己的理財習慣」）。
 - 圖表題第一段只重寫圖表，沒有分析趨勢或原因。
 
