@@ -3,7 +3,7 @@ name: english-review
 description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習建議。批改英文中譯英、作文、篇章結構、閱讀或詞彙題，或規劃英文複習時使用。
 ---
 
-# 學測英文注意事項（更新至 2026-12-07）
+# 學測英文注意事項（更新至 2026-12-09）
 
 ## 成績紀錄
 | 日期 | 內容 | 結果 |
@@ -20,6 +20,7 @@ description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習�
 | 2026-11-30 | 中譯英（人類用火，嚴格批改） | 4/8 |
 | 2026-12-02 | 課本 p.138-139 政治法律主題中譯英 14 句 | 預估 28/56 |
 | 2026-12-07 | 妙妙第 14 回作文（求職信） | 預估 13/20 |
+| 2026-12-09 | 課本 p.142-143 天然災害中譯英 14 句 | 預估 29/56（課本 14 句：33 → 28 → 29） |
 
 **強項**：閱讀測驗（24/24 全對）。
 **最弱題型**：篇章結構（4/8），以及文章結構題（寫作手法題、指涉題）。
@@ -28,7 +29,7 @@ description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習�
 
 ### 文法
 - **可數名詞單複數與冠詞**（最常反覆）：data center 應為 data centers、money problem 應為 money problems、漏掉 a／the。
-- **主詞動詞單複數不一致**（仍反覆出現）：11-29 寫成 actions ... ranges，應為 actions ... range，或改主詞為 behavior ranges。12-02 又出現：services is、police works（police 是複數，應為 police work）；代名詞 it／they 混用，指同一個複數名詞要一路用 they。
+- **主詞動詞單複數不一致**（仍反覆出現）：11-29 寫成 actions ... ranges，應為 actions ... range，或改主詞為 behavior ranges。12-02 又出現：services is、police works（police 是複數，應為 police work）；代名詞 it／they 混用，指同一個複數名詞要一路用 they。12-09 又出現：Typhoon strike、frequency and intensity overwhelms（兩個主詞用 and 連接要用複數動詞）、it impact。
 - **時態**：描述過去的事卻用現在式。
 - **逗號接句**（comma splice）：中譯英和作文都出現。
   - 12-02：「, however,」連接兩個完整句子也是逗號接句，要改成「; however,」或句號分開。
@@ -53,7 +54,15 @@ description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習�
 - **As 子句缺動詞**（12-02）：As 引導的子句也要有主詞和限定動詞。
 - **平行結構**（12-02）：and 前後要同詞性，不能前面是限定動詞、後面接 and causing。
 
+- **單複數與冠詞**（12-09 再次大量出現）：typhoon、agency、building、rescue team 單數沒有冠詞；pose threat 應為 pose a threat。
+- **時態前後不一致**（12-09）：同一段描述 is、made、hinder 混用，要統一時態。
+- **平行結構**（12-09）：bring／causing、water rationing and promote 前後詞性不一致。
+- **詞性**（12-09）：disaster relieve → relief（名詞）；that smooth → smoothly（修飾動詞用副詞）。
+- **句型**（12-09 新弱點）：cause + O + to V；let + O + 原形動詞，make + O + 形容詞；take measures（採取措施）。
+- **標點**：英文裡不能用中文頓號「、」，要用逗號。
+
 ### 用字與搭配
+- 天災用字（12-09）：aftershocks（餘震）、offshore（離岸）、vegetation（植被，不是 plantation）、crops（農作物）、water resources（水資源）、water conservation（節水）、suspension of work and classes（停班停課）。
 - 法律用字（12-02）：constitution（憲法）／amendment（修正案）、the accused／defendant（被告）、court（法院）、legal system（法律制度）、examine evidence（審查證據）、labor law（勞動法）、family law（家事法）。
 - 中式英文、用字精準度不足：debate／communication、clone／replicate、scenario 誤用（應為 condition）、believe 不能接 as（應用 interpreted as）。
 - 動詞與介系詞搭配：consent to、approve of、answers to、bring peace to。
@@ -61,12 +70,12 @@ description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習�
 - 詞彙題：suspended 與 renewed 混淆。
 
 ### 漏譯
-- 漏譯修飾語：「很多」、「內心」（inner peace）、「炙熱」、「高燒」、「旨在」、AI、「大約」（about）、「所有」、「其他」、「至少」（12-02）。
+- 漏譯修飾語：「很多」、「內心」（inner peace）、「炙熱」、「高燒」、「旨在」、AI、「大約」（about）、「所有」、「其他」、「至少」（12-02）；「天然」、these events、heavily、even、「節水」（12-09）。
 - 翻完要逐詞對照中文，確認每個修飾語都有譯到。
 
 ### 拼字
-- 拼錯基本單字：dameged、caugh、healt、immume、relience、feel／fell、Futhermore、supress（應為 suppress）；12-02：well（應為 will）、benificial（beneficial）、amost（almost）、presedential（presidential）、county（country）、Utimately（Ultimately）、safty（safety）、recieve（receive）、heave、get rid off（get rid of）、beside（besides，「此外」）；12-07：welling、acadamics（academics）、interect（interest）、oppertunity（opportunity）、every end。
-- 連字號：solar-powered。
+- 拼錯基本單字：dameged、caugh、healt、immume、relience、feel／fell、Futhermore、supress（應為 suppress）；12-02：well（應為 will）、benificial（beneficial）、amost（almost）、presedential（presidential）、county（country）、Utimately（Ultimately）、safty（safety）、recieve（receive）、heave、get rid off（get rid of）、beside（besides，「此外」）；12-07：welling、acadamics（academics）、interect（interest）、oppertunity（opportunity）、every end；12-09：driece（fierce）、countinously（continuously）、distructive（destructive）、happed（happened）、down thon（downtown）、collapased（collapsed）、loses（losses）、sudder、serverely（severely）、volenteers（volunteers）、orgnizations（organizations）。
+- 連字號：solar-powered、drought-resistant。
 
 ### 作文
 - **書信格式**（12-07 求職信）：開頭不用 Hello，要寫 Dear Sir or Madam,；結尾寫 Best regards, 再換行署名。
@@ -91,7 +100,7 @@ description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習�
 - 寫作手法題、文章結構題。
 
 ## 已掌握的句型（可以鼓勵多用）
-inspire sb to V、one of which、strike a balance、pose a threat to、not A but B、range from A to B（搭配 V-ing 的平行結構）、for fear that、what they say、give top priority to、piece together、at large、long-awaited（12-02 用得好）。
+inspire sb to V、one of which、strike a balance、pose a threat to、not A but B、range from A to B（搭配 V-ing 的平行結構）、for fear that、what they say、give top priority to、piece together、at large、long-awaited（12-02 用得好）、be busy V-ing（三個 V-ing 平行）、has been dormant for、let one's guard down、There is no telling（12-09 用得好）。
 
 ### 11-30 參考答案（人類用火）
 1. New evidence shows that the history of humans making fire can be traced back to about 400,000 years ago.
@@ -110,6 +119,7 @@ inspire sb to V、one of which、strike a balance、pose a threat to、not A but
 4. **錯字本**：把上面拼錯的字和搭配詞整理成卡片，每天複習。
 
 ### 交卷前自我檢查表
+**每句寫完先做「三查」（12-09 建議）：主詞動詞一致、名詞單複數／冠詞、時態。**
 - 每個可數名詞：單數有沒有冠詞？應該是複數嗎？
 - 每個主詞：動詞單複數一致嗎？
 - 時態：過去的事有用過去式嗎？
