@@ -22,6 +22,7 @@ description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習�
 | 2026-12-07 | 妙妙第 14 回作文（求職信） | 預估 13/20 |
 | 2026-12-09 | 課本 p.142-143 天然災害中譯英 14 句 | 預估 29/56（課本 14 句：33 → 28 → 29） |
 | 2026-12-10 | 課本 p.146-147 時事議題中譯英 14 句 | 預估 22/56（29 → 22），漏譯很多 |
+| 2026-12-10 | Unit 2 依提示作答 3–5 | 3 錯；4、5 Not until 倒裝正確（5 後面重複 Emily，應改 she） |
 
 **強項**：閱讀測驗（24/24 全對）。
 **最弱題型**：篇章結構（4/8），以及文章結構題（寫作手法題、指涉題）。
@@ -49,7 +50,7 @@ description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習�
 - **it is best not to V**、**prevent sth from V-ing**。
 
 - **不可數名詞與單複數**（11-30、12-02 兩次）：evidence 不可數，不能寫 evidences（已經錯第二次）；「人類的歷史」是 the history of humans，不是 the history of human。
-- **ability 後面接 to V**（11-30）：The ability to make and control fire，不是 The ability that human can produce。
+- **ability 後面接 to V**（11-30）：The ability to make and control fire，不是 The ability that human can produce。12-10 同類錯誤：the plan that the government intended to … 應為 **the plan to V**（The government's plan to cut …）。
 - **主詞前後一致**（11-30）：主詞是「人類」就一路用 humans／themselves，不要中途改成 us。
 
 - **As 子句缺動詞**（12-02）：As 引導的子句也要有主詞和限定動詞。
@@ -65,6 +66,7 @@ description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習�
 - **12-10 新錯誤**：單複數（governments、attacks、terrorists、crises）；時態（break／end out 2020 → broke out in 2020）；詞性（The important → The importance、modern social → modern society）；try to via V-ing 句構錯（try to + 原形，或 by V-ing）；in case ≠ 以免（「以免」用 so as not to／to avoid V-ing）。
 
 ### 用字與搭配
+- 12-10：「減少」是 cut，不是 cut off（切斷）；expenses 不是 expanses；「引起抗議」用 has sparked nationwide protests。參考答案：The government's plan to cut education spending has sparked nationwide protests.
 - 時事用字（12-10）：infrastructure、casualties、surveillance、lockdown、social distancing、make a difference、informed decision、woke culture。
 - 天災用字（12-09）：aftershocks（餘震）、offshore（離岸）、vegetation（植被，不是 plantation）、crops（農作物）、water resources（水資源）、water conservation（節水）、suspension of work and classes（停班停課）。
 - 法律用字（12-02）：constitution（憲法）／amendment（修正案）、the accused／defendant（被告）、court（法院）、legal system（法律制度）、examine evidence（審查證據）、labor law（勞動法）、family law（家事法）。
@@ -78,7 +80,7 @@ description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習�
 - 翻完要逐詞對照中文，確認每個修飾語都有譯到。
 
 ### 拼字
-- 拼錯過的字（學生要求：只列正確拼法，不列錯的寫法）：damaged、cough、health、immune、reliance、fell、Furthermore、suppress、will、beneficial、almost、presidential、country、Ultimately、safety、receive、get rid of、besides、academics、interest、opportunity、fierce、continuously、destructive、happened、downtown、collapsed、losses、severely、volunteers、organizations、occurred、relief；12-10：human、burning、greenhouse、survival、government、Taiwanese、bankruptcy、pandemic、progress、healthier、strengthen、healthcare、civilians、widespread、intelligence、decisions。
+- 拼錯過的字（學生要求：只列正確拼法，不列錯的寫法）：damaged、cough、health、immune、reliance、fell、Furthermore、suppress、will、beneficial、almost、presidential、country、Ultimately、safety、receive、get rid of、besides、academics、interest、opportunity、fierce、continuously、destructive、happened、downtown、collapsed、losses、severely、volunteers、organizations、occurred、relief；12-10：human、burning、greenhouse、survival、government、Taiwanese、bankruptcy、pandemic、progress、healthier、strengthen、healthcare、civilians、widespread、intelligence、decisions、expenses。
 - 連字號：solar-powered、drought-resistant。
 
 ### 作文
