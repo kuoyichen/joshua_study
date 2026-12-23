@@ -68,7 +68,8 @@ description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習�
 
 ### 用字與搭配
 - **片語與慣用語**（2026-12-23 Vocabulary 4000 Unit 12 Review）：
-  - 錯題：13 誤選 hooked on，應為 **engaged to**（訂婚）；18 誤選 make one's hair stand on end，應為 **bridge the generation gap**（句型 It takes patience to V）；25 誤選 in hand，應為 **in the dark**（被蒙在鼓裡）。
+  - 錯題：13 誤選 hooked on，應為 **engaged to**（訂婚）；18 誤選 make one's hair stand on end，應為 **bridge the generation gap**（句型 It takes patience to V）；25 誤選 in hand，應為 **in the dark**（被蒙在鼓裡）；26 誤選 within an inch，應為 **at the foot** (of Lishan)（山腳下），線索在後兩句的 down hill、valley。**克漏字要往後讀一到兩句再選。**
+  - 造句：漏了 be 動詞，並把 not in the least 寫成 not at the least。正確為 He is not in the least worried about this test.
   - 答對但不熟、要再複習：jealous of、evidently／be in the wrong、be guaranteed for、exactly what、hang on（持續）、not in the least、get on one's nerves。
 - 12-10：「減少」是 cut，不是 cut off（切斷）；expenses 不是 expanses；「引起抗議」用 has sparked nationwide protests。參考答案：The government's plan to cut education spending has sparked nationwide protests.
 - 時事用字（12-10）：infrastructure、casualties、surveillance、lockdown、social distancing、make a difference、informed decision、woke culture。
