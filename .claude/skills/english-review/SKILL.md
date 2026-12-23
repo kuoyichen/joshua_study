@@ -3,7 +3,7 @@ name: english-review
 description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習建議。批改英文中譯英、作文、篇章結構、閱讀或詞彙題，或規劃英文複習時使用。
 ---
 
-# 學測英文注意事項（更新至 2026-12-10）
+# 學測英文注意事項（更新至 2026-12-23）
 
 ## 成績紀錄
 | 日期 | 內容 | 結果 |
@@ -23,6 +23,7 @@ description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習�
 | 2026-12-09 | 課本 p.142-143 天然災害中譯英 14 句 | 預估 29/56（課本 14 句：33 → 28 → 29） |
 | 2026-12-10 | 課本 p.146-147 時事議題中譯英 14 句 | 預估 22/56（29 → 22），漏譯很多 |
 | 2026-12-10 | Unit 2 依提示作答 3–5 | 3 錯；4、5 Not until 倒裝正確（5 後面重複 Emily，應改 she） |
+| 2026-12-23 | Vocabulary 4000 Unit 12 Review (E~L) | 92 分 |
 
 **強項**：閱讀測驗（24/24 全對）。
 **最弱題型**：篇章結構（4/8），以及文章結構題（寫作手法題、指涉題）。
@@ -66,6 +67,9 @@ description: Kuoyi 學測英文的成績紀錄、反覆出現的錯誤與練習�
 - **12-10 新錯誤**：單複數（governments、attacks、terrorists、crises）；時態（break／end out 2020 → broke out in 2020）；詞性（The important → The importance、modern social → modern society）；try to via V-ing 句構錯（try to + 原形，或 by V-ing）；in case ≠ 以免（「以免」用 so as not to／to avoid V-ing）。
 
 ### 用字與搭配
+- **片語與慣用語**（2026-12-23 Vocabulary 4000 Unit 12 Review）：
+  - 錯題：13 誤選 hooked on，應為 **engaged to**（訂婚）；18 誤選 make one's hair stand on end，應為 **bridge the generation gap**（句型 It takes patience to V）；25 誤選 in hand，應為 **in the dark**（被蒙在鼓裡）。
+  - 答對但不熟、要再複習：jealous of、evidently／be in the wrong、be guaranteed for、exactly what、hang on（持續）、not in the least、get on one's nerves。
 - 12-10：「減少」是 cut，不是 cut off（切斷）；expenses 不是 expanses；「引起抗議」用 has sparked nationwide protests。參考答案：The government's plan to cut education spending has sparked nationwide protests.
 - 時事用字（12-10）：infrastructure、casualties、surveillance、lockdown、social distancing、make a difference、informed decision、woke culture。
 - 天災用字（12-09）：aftershocks（餘震）、offshore（離岸）、vegetation（植被，不是 plantation）、crops（農作物）、water resources（水資源）、water conservation（節水）、suspension of work and classes（停班停課）。
